@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Niteen Hegde | Tabla Artist</title>
+  <meta name="description" content="Niteen Hegde — Tabla virtuoso in Indian classical music. Explore performances, concerts, and learn Tabla online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">Niteen Hegde</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-orb hero-orb--1"></div>
+    <div class="hero-orb hero-orb--2"></div>
+    <div class="hero-orb hero-orb--3"></div>
+    <div class="hero-mandala hero-mandala--left">
+      <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="200" cy="200" r="190" stroke="currentColor" stroke-width="0.5"/>
+        <circle cx="200" cy="200" r="160" stroke="currentColor" stroke-width="0.5"/>
+        <circle cx="200" cy="200" r="130" stroke="currentColor" stroke-width="0.5"/>
+        <circle cx="200" cy="200" r="100" stroke="currentColor" stroke-width="0.5"/>
+        <circle cx="200" cy="200" r="70" stroke="currentColor" stroke-width="0.5"/>
+        <circle cx="200" cy="200" r="40" stroke="currentColor" stroke-width="0.5"/>
+        <path d="M200 10 Q240 105 200 200 Q160 105 200 10Z" stroke="currentColor" stroke-width="0.5"/>
+        <path d="M390 200 Q295 240 200 200 Q295 160 390 200Z" stroke="currentColor" stroke-width="0.5"/>
+        <path d="M200 390 Q160 295 200 200 Q240 295 200 390Z" stroke="currentColor" stroke-width="0.5"/>
+        <path d="M10 200 Q105 160 200 200 Q105 240 10 200Z" stroke="currentColor" stroke-width="0.5"/>
+        <path d="M60 60 L340 340 M340 60 L60 340" stroke="currentColor" stroke-width="0.3"/>
+        <path d="M200 10 L200 390 M10 200 L390 200" stroke="currentColor" stroke-width="0.3"/>
+      </svg>
+    </div>
+    <div class="hero-mandala hero-mandala--right">
+      <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="150" cy="150" r="140" stroke="currentColor" stroke-width="0.5"/>
+        <circle cx="150" cy="150" r="110" stroke="currentColor" stroke-width="0.5"/>
+        <circle cx="150" cy="150" r="80" stroke="currentColor" stroke-width="0.5"/>
+        <circle cx="150" cy="150" r="50" stroke="currentColor" stroke-width="0.5"/>
+        <circle cx="150" cy="150" r="20" stroke="currentColor" stroke-width="0.5"/>
+        <path d="M150 10 Q180 80 150 150 Q120 80 150 10Z" stroke="currentColor" stroke-width="0.5"/>
+        <path d="M290 150 Q220 180 150 150 Q220 120 290 150Z" stroke="currentColor" stroke-width="0.5"/>
+        <path d="M150 290 Q120 220 150 150 Q180 220 150 290Z" stroke="currentColor" stroke-width="0.5"/>
+        <path d="M10 150 Q80 120 150 150 Q80 180 10 150Z" stroke="currentColor" stroke-width="0.5"/>
+      </svg>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-ornament">&#x2726; &#x2726; &#x2726;</div>
+        <p class="hero-subtitle">Indian Classical Tabla Artist</p>
+        <h1 class="hero-title">Niteen Hegde</h1>
+        <div class="hero-divider">
+          <span></span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><circle cx="12" cy="12" r="4"/></svg>
+          <span></span>
+        </div>
+        <p class="hero-tagline">The rhythm that echoes the soul of Indian classical music</p>
+        <div class="hero-actions">
+          <a href="#videos" class="btn btn-primary">Watch Performances</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="hero-photo-glow"></div>
+        <div class="hero-photo-frame">
+          <img src="images/niteen-hero.png" alt="Niteen Hegde — Tabla Artist">
+        </div>
+        <div class="hero-photo-corners">
+          <span class="corner corner--tl"></span>
+          <span class="corner corner--tr"></span>
+          <span class="corner corner--bl"></span>
+          <span class="corner corner--br"></span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="about-image-frame">
+            <img src="images/niteen-portrait.jpg" alt="Niteen Hegde with Tabla" loading="lazy"
+                 onerror="this.style.display='none'">
+          </div>
+          <div class="about-image-accent"></div>
+        </div>
+        <div class="about-content">
+          <h2 class="section-label">About</h2>
+          <h3 class="section-title">A Life Devoted to Rhythm</h3>
+          <p>
+            Niteen Hegde is a distinguished Tabla artist rooted in the rich traditions of
+            Indian classical music. With decades of rigorous training and performance,
+            he has honed a style that is both deeply traditional and vibrantly expressive.
+          </p>
+          <p>
+            Trained under the tutelage of renowned masters, Niteen's playing is
+            characterised by intricate layakari, powerful compositions, and an innate
+            ability to elevate every musical collaboration. His command over the Tabla
+            spans solo recitals, jugalbandi, and accompaniment across Hindustani
+            classical vocal and instrumental concerts.
+          </p>
+          <p>
+            Beyond performance, Niteen is a passionate educator who believes in passing
+            the art of Tabla to the next generation. He offers structured online classes
+            for students worldwide, making this ancient art form accessible to all.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight">
+              <span class="highlight-number">25+</span>
+              <span class="highlight-label">Years of Performance</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight-number">500+</span>
+              <span class="highlight-label">Concerts Worldwide</span>
+            </div>
+            <div class="highlight">
+              <span class="highlight-number">200+</span>
+              <span class="highlight-label">Students Trained</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Videos Section -->
+  <section class="section videos" id="videos">
+    <div class="container">
+      <h2 class="section-label center">Performances</h2>
+      <h3 class="section-title center">Watch &amp; Listen</h3>
+      <p class="section-description center">
+        Experience the mesmerising rhythms of Niteen Hegde's Tabla through select performances and concert recordings.
+      </p>
+      <div class="video-grid">
+        <div class="video-card featured">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID_1"
+              title="Tabla Solo — Niteen Hegde"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h4>Tabla Solo Performance</h4>
+            <p>A captivating solo recital showcasing intricate compositions and layakari.</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID_2"
+              title="Concert Accompaniment"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h4>Concert Accompaniment</h4>
+            <p>Accompanying a Hindustani classical vocal recital.</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID_3"
+              title="Jugalbandi Performance"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h4>Jugalbandi</h4>
+            <p>A thrilling rhythmic dialogue between percussion masters.</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID_4"
+              title="Live at Music Festival"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h4>Live at Music Festival</h4>
+            <p>An electrifying performance at a prestigious music festival.</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID_5"
+              title="Tabla &amp; Sitar Collaboration"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h4>Tabla &amp; Sitar Collaboration</h4>
+            <p>A beautiful collaboration blending melody and rhythm.</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID_6"
+              title="Workshop &amp; Masterclass"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h4>Workshop &amp; Masterclass</h4>
+            <p>Teaching the next generation — a glimpse into online Tabla lessons.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <h2 class="section-label center">Gallery</h2>
+      <h3 class="section-title center">Moments from the Stage</h3>
+      <p class="section-description center">
+        A visual journey through concerts, festivals, and collaborations.
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--wide">
+          <img src="images/gallery-1.jpg" alt="Niteen Hegde performing at a concert" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Concert Performance</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-2.jpg" alt="Close-up of Tabla during performance" loading="lazy">
+          <div class="gallery-overlay">
+            <span>The Tabla</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-3.jpg" alt="Niteen Hegde at a music festival" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Music Festival</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-4.jpg" alt="Collaboration with fellow musicians" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Musical Collaboration</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--tall">
+          <img src="images/gallery-5.jpg" alt="Niteen Hegde with students" loading="lazy">
+          <div class="gallery-overlay">
+            <span>With Students</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-6.jpg" alt="Backstage at a concert" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Backstage</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--wide">
+          <img src="images/gallery-7.jpg" alt="Stage view of a grand concert" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Grand Concert</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-8.jpg" alt="Award ceremony" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Recognition</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2 class="section-label">Get in Touch</h2>
+          <h3 class="section-title">Let's Connect</h3>
+          <p>
+            Whether you are a student eager to learn the art of Tabla or a concert
+            organiser looking to feature Niteen Hegde at your event, feel free to reach out.
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:contact@niteenhegde.com">contact@niteenhegde.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <strong>Based in</strong>
+                <span>India</span>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+              <label for="inquiry">I am a</label>
+              <select id="inquiry" name="inquiry" required>
+                <option value="" disabled selected>Select your purpose</option>
+                <option value="student">Student — I want to learn Tabla online</option>
+                <option value="organizer">Concert Organiser — I want to book for an event</option>
+                <option value="collaboration">Musician — Interested in collaboration</option>
+                <option value="other">Other inquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell us more about your inquiry..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-logo">Niteen Hegde</span>
+          <p>Tabla Artist &bull; Indian Classical Music</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="#about">About</a>
+          <a href="#videos">Videos</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-contact">
+          <a href="mailto:contact@niteenhegde.com" class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            contact@niteenhegde.com
+          </a>
+          <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            +91 98765 43210
+          </a>
+        </div>
+        <p class="footer-copy">&copy; 2026 Niteen Hegde. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
